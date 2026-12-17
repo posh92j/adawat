@@ -1,0 +1,1 @@
+{"name":"أدوات المساعد","short_name":"المساعد","description":"سجل الغيابات والإنذارات","start_url":".","display":"standalone","background_color":"#f4f5f7","theme_color":"#2f4bdb","lang":"ar","scope":"/adawat/","dir":"rtl","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
